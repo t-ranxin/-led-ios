@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#08090d" />
+<title>闪灯同步 · 主控面板</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="./css/app.css" />
+</head>
+<body>
+<div class="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="mark">⚡</span>
+      <div class="brand-text">
+        <h1>闪灯同步 <em>LED SYNC</em></h1>
+        <p>矩阵主控 · 服务端统一算时序 · 手机只执行</p>
+      </div>
+    </div>
+    <div class="pills">
+      <span class="pill" id="pill-conn"><i class="dot"></i><span id="conn-text">连接中…</span></span>
+      <span class="pill">在线 <b id="pill-online">0</b> / <b id="pill-total">0</b></span>
+      <span class="pill pill-mono" id="pill-addr">--</span>
+      <button class="pill pill-btn" id="btn-tablet" title="用平板/另一台设备扫码打开本面板">平板扫码打开</button>
+      <span class="pill pill-accent" id="pill-bpm">-- BPM</span>
+      <span class="pill pill-state" id="pill-run">已停止</span>
+    </div>
+  </header>
+
+  <main class="grid">
+    <!-- ================= 左列：矩阵 + 设备 ================= -->
+    <div class="col">
+      <section class="card">
+        <div class="card-head">
+          <h2>矩阵排布</h2>
+          <span class="hint" id="matrix-hint">先点格子，再点设备完成绑定</span>
+        </div>
+
+        <div class="matrix-tools">
+          <label class="mini-field"><span>行</span><input id="m-rows" type="number" min="1" max="12" /></label>
+          <label class="mini-field"><span>列</span><input id="m-cols" type="number" min="1" max="12" /></label>
+          <button class="btn btn-ghost btn-sm" id="btn-apply-size">应用尺寸</button>
+          <div class="spacer"></div>
+          <div class="chips" id="size-presets"></div>
+        </div>
+
+        <div class="matrix-wrap">
+          <div class="matrix-grid" id="matrix-grid"></div>
+        </div>
+
+        <div class="matrix-foot">
+          <span id="matrix-stat">0 / 0 格已绑定</span>
+          <div class="row-btns">
+            <button class="btn btn-ghost btn-sm" id="btn-autofill">自动填充</button>
+            <button class="btn btn-ghost btn-sm" id="btn-clear-matrix">清空矩阵</button>
+          </div>
+        </div>
+        <p class="note">拖动设备或格子可互换位置；服务端按矩阵坐标计算所有效果偏移，改布局不影响已装 App。<b>只有绑进格子的手机才会跟着闪</b>，连上但没绑的不参与演出。</p>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>设备</h2>
+          <span class="hint">离线设备保留位置，重连自动恢复</span>
+        </div>
+        <ul class="device-list" id="device-list"></ul>
+      </section>
+    </div>
+
+    <!-- ================= 中列：节拍 + 闪光 + 效果 ================= -->
+    <div class="col">
+      <div class="mode-bar" id="mode-bar">
+        <button class="mode-btn is-on" data-mode="beat">节拍效果</button>
+        <button class="mode-btn" data-mode="frame">帧序列</button>
+        <span class="mode-hint" id="mode-hint">按 BPM 节拍驱动闪光</span>
+      </div>
+
+      <section class="card transport" id="beat-card">
+        <div class="card-head">
+          <h2>节拍</h2>
+          <span class="hint" id="clock-hint">Tap Tempo 或直接设 BPM</span>
+        </div>
+
+        <div class="tempo-main">
+          <div class="bpm-block">
+            <div class="bpm-value"><b id="bpm-value">120</b><span>BPM</span></div>
+            <div class="bpm-edit">
+              <button class="step" id="bpm-minus">−</button>
+              <input id="bpm-input" type="number" min="40" max="240" step="1" value="120" />
+              <button class="step" id="bpm-plus">+</button>
+            </div>
+          </div>
+          <div class="tempo-side">
+            <button class="btn btn-tap" id="btn-tap"><b>Tap</b><small>连点取速 · 空格</small></button>
+            <label class="mini-field wide"><span>拍号</span>
+              <select id="beats-per-bar">
+                <option value="2">2/4</option>
+                <option value="3">3/4</option>
+                <option value="4" selected>4/4</option>
+                <option value="6">6/8</option>
+                <option value="8">8/8</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="beat-strip">
+          <div class="beat-dots" id="beat-dots"></div>
+          <div class="beat-bar"><i id="beat-fill"></i></div>
+          <span class="beat-tag" id="beat-tag">第 -- 拍</span>
+        </div>
+
+        <label class="row range-row">
+          <span>全局时间偏移<em id="offset-val">0 ms</em></span>
+          <input id="offset" type="range" min="-200" max="200" step="5" value="0" />
+          <small>整体提前/延后所有闪光，用来对齐现场背景音乐（不影响 BPM）</small>
+        </label>
+
+        <div class="controls">
+          <button class="btn btn-primary btn-lg" id="btn-start">开始节拍</button>
+          <button class="btn btn-danger btn-lg" id="btn-stop">停止</button>
+          <button class="btn btn-ghost btn-lg" id="btn-test-all">全体测试一次</button>
+        </div>
+        <p class="note">演出中改任何参数都不用停：会在下一个拍点生效（约 0.3–0.8 秒），拍子不中断。</p>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>闪光参数</h2>
+          <span class="hint" id="bright-hint">亮度分级：--</span>
+        </div>
+
+        <div class="two">
+          <label class="row range-row">
+            <span>闪光时长<em id="dur-val">90 ms</em></span>
+            <input id="duration" type="range" min="10" max="400" step="5" value="90" />
+          </label>
+          <label class="row range-row">
+            <span>闪光亮度<em id="level-val">100 %</em></span>
+            <input id="level" type="range" min="0" max="100" step="5" value="100" />
+          </label>
+        </div>
+
+        <div class="downbeat">
+          <label class="switch-line">
+            <input id="db-enabled" type="checkbox" />
+            <span>重拍独立参数<small>每小节第一拍用单独亮度与时长，突出重音</small></span>
+          </label>
+          <div class="two" id="db-fields">
+            <label class="row range-row">
+              <span>重拍亮度<em id="db-level-val">100 %</em></span>
+              <input id="db-level" type="range" min="0" max="100" step="5" value="100" />
+            </label>
+            <label class="row range-row">
+              <span>重拍时长<em id="db-dur-val">140 ms</em></span>
+              <input id="db-dur" type="range" min="10" max="400" step="5" value="140" />
+            </label>
+          </div>
+        </div>
+
+        <label class="switch-line preview-line">
+          <input id="preview" type="checkbox" />
+          <span>预演模式<small>节拍时钟照常跑、所有闪光灯不点亮，方便对音乐找拍</small></span>
+        </label>
+      </section>
+
+      <section class="card" id="effect-card">
+        <div class="card-head">
+          <h2>效果</h2>
+          <span class="hint">全部由服务端按矩阵坐标计算延迟</span>
+        </div>
+        <div class="effect-tabs" id="effect-tabs"></div>
+        <p class="effect-desc" id="effect-desc"></p>
+        <div class="effect-params" id="effect-params"></div>
+      </section>
+
+      <!-- 帧序列：只在「帧序列」模式下显示；图案包与剧本都是纯数据 -->
+      <section class="card frame-card" id="frame-card" hidden>
+        <div class="card-head">
+          <h2>帧序列</h2>
+          <span class="hint" id="frame-hint">6 行 × 5 列手绘亮度 · 过渡由服务端插值下发</span>
+        </div>
+        <div class="pack-bar" id="pack-bar"></div>
+        <div class="frame-work">
+          <div class="frame-editor">
+            <div class="frame-grid" id="frame-grid"></div>
+            <div class="brush" id="brush"></div>
+          </div>
+          <div class="frame-side">
+            <div class="frame-name-row" id="frame-name-row"></div>
+            <div class="frame-list" id="frame-list"></div>
+          </div>
+        </div>
+        <div class="seq-bar" id="seq-bar"></div>
+        <div class="seq-steps" id="seq-steps"></div>
+        <div class="seq-play" id="seq-play"></div>
+        <p class="note">每一段只有两个参数：<b>目标帧 + 过渡时长</b>。时长填 0 是硬切；想让某帧停一会儿，就再插一段「同一帧 → 停留毫秒」。全程走原有预下发协议，手机端不用改。</p>
+      </section>
+    </div>
+
+    <!-- ================= 右列：配网 + 预设 + 安全 ================= -->
+    <div class="col">
+      <section class="card setup-card">
+        <div class="card-head">
+          <h2>手机配网</h2>
+          <span class="hint">扫一下自动填地址</span>
+        </div>
+        <div class="setup-body">
+          <canvas id="qr-canvas" width="176" height="176"></canvas>
+          <div class="setup-info">
+            <b id="setup-addr">--</b>
+            <p class="note">手机 App 点「扫码填入」对着这里扫，IP 和端口自动填好，再点「连接并运行」。40 台手机可以挨个扫，不用敲字。</p>
+            <button class="btn btn-ghost btn-sm" id="btn-qr-big">放大到全屏</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>预设</h2>
+          <span class="hint">只存 BPM + 闪光 + 效果，矩阵不动</span>
+        </div>
+        <div class="preset-save">
+          <input id="preset-name" placeholder="预设名，例如：开场 / 副歌" maxlength="30" />
+          <button class="btn btn-ghost btn-sm" id="btn-save-preset">保存当前</button>
+        </div>
+        <ul class="preset-list" id="preset-list"></ul>
+      </section>
+
+      <section class="card safety">
+        <div class="card-head"><h2>全局控制</h2><span class="hint">现场应急</span></div>
+        <button class="btn btn-panic" id="btn-panic">立即关闭全部闪光</button>
+        <p class="note">急停会同时停掉节拍并清空所有手机上的待执行计划，避免再被点亮。</p>
+      </section>
+
+      <section class="card">
+        <div class="card-head"><h2>现场检查</h2><span class="hint">开演前逐条过</span></div>
+        <ul class="checklist" id="checklist"></ul>
+      </section>
+    </div>
+  </main>
+
+  <!-- 窄屏（平板竖屏/手机）用的粘底快捷条 -->
+  <div class="quickbar" id="quickbar">
+    <span class="qb-bpm" id="qb-bpm">-- BPM</span>
+    <button class="btn btn-primary" id="qb-start">开始</button>
+    <button class="btn" id="qb-stop">停止</button>
+    <button class="btn btn-panic" id="qb-panic">急停</button>
+  </div>
+
+  <footer class="foot">
+    <span>服务端 <b id="foot-version">--</b> · <span id="foot-ip">--</span></span>
+    <span>手机端只需安装一次 App，后续加效果不用重新打包</span>
+  </footer>
+</div>
+
+<div class="toast" id="toast"></div>
+<aside class="log-panel" id="log-panel">
+  <div class="log-head">服务端事件 <button id="log-clear">清空</button></div>
+  <ul id="log-list"></ul>
+</aside>
+
+<div class="qr-overlay" id="qr-overlay">
+  <div class="qr-box">
+    <canvas id="qr-big" width="560" height="560"></canvas>
+    <div class="qr-addr" id="qr-big-addr">--</div>
+    <div class="qr-tip">手机 App → 扫码填入 · 点空白处关闭</div>
+  </div>
+</div>
+
+<div class="qr-overlay" id="tablet-overlay">
+  <div class="qr-box">
+    <canvas id="qr-tablet" width="560" height="560"></canvas>
+    <div class="qr-addr" id="tablet-url">--</div>
+    <div class="qr-tip">平板 / 手机浏览器扫码 → 直接打开这个主控面板 · 点空白处关闭</div>
+  </div>
+</div>
+
+<script src="./js/qrcode.js"></script>
+<script src="./js/app.js"></script>
+<script src="./js/frames.js"></script>
+</body>
+</html>

@@ -1,0 +1,1496 @@
+{
+  "matrix": {
+    "rows": 4,
+    "cols": 4,
+    "layout": {
+      "0-0": "A01",
+      "0-1": "P001F",
+      "0-2": "PD39F"
+    }
+  },
+  "tempo": {
+    "bpm": 85.2,
+    "beatsPerBar": 4,
+    "offsetMs": -20,
+    "beatPeriodMs": 704.225
+  },
+  "flash": {
+    "durationMs": 165,
+    "level": 100,
+    "downbeat": {
+      "enabled": true,
+      "level": 100,
+      "durationMs": 275
+    },
+    "preview": false
+  },
+  "effect": {
+    "type": "sequential",
+    "params": {
+      "stepMs": 185.0
+    }
+  },
+  "seed": 7,
+  "devices": {
+    "P9FB0": {
+      "name": "P9FB0",
+      "model": "Xiaomi 25098PN5AC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796361288206
+    },
+    "P0000": {
+      "name": "P0000",
+      "model": "Xiaomi 25098PN5AC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796458300486
+    },
+    "P09E1": {
+      "name": "陪陪哥",
+      "model": "Xiaomi 25079RPDCC",
+      "brightness": true,
+      "maxLevel": 15,
+      "lastSeen": 1796458554508
+    },
+    "小米15u": {
+      "name": "P0000",
+      "model": "Xiaomi 25019PNF3C",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796458359958
+    },
+    "PEBAF": {
+      "name": "PEBAF",
+      "model": "Xiaomi 2607DRA18C",
+      "brightness": false,
+      "maxLevel": 1,
+      "lastSeen": 1796361273590
+    },
+    "note17Pro": {
+      "name": "note17Pro",
+      "model": "Xiaomi 2607DRA18C",
+      "brightness": false,
+      "maxLevel": 1,
+      "lastSeen": 1796458275782
+    },
+    "17": {
+      "name": "P0000",
+      "model": "Xiaomi 25113PN0EC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796384773372
+    },
+    "17PRO": {
+      "name": "P9FB0",
+      "model": "Xiaomi 25098PN5AC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796472421515
+    },
+    "Turbo5白": {
+      "name": "Turbo5白",
+      "model": "Xiaomi 2511FRT34C",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474218075
+    },
+    "turbo5青": {
+      "name": "turbo5青",
+      "model": "Xiaomi 2511FRT34C",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474225162
+    },
+    "PF7CF": {
+      "name": "PF7CF",
+      "model": "Xiaomi 2602BRT18C",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796385103392
+    },
+    "turbo5max蓝": {
+      "name": "turbo5max蓝",
+      "model": "Xiaomi 2602BRT18C",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474235059
+    },
+    "Turbo5Max橙": {
+      "name": "Turbo5Max橙",
+      "model": "Xiaomi 2602BRT18C",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387757174
+    },
+    "K190MAX": {
+      "name": "K190MAX",
+      "model": "Xiaomi 2604FRK1EC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387758837
+    },
+    "17TPRO": {
+      "name": "17TPRO",
+      "model": "Xiaomi M025EC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387684385
+    },
+    "17tPRO紫": {
+      "name": "17tPRO紫",
+      "model": "Xiaomi M025EC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387686016
+    },
+    "17T": {
+      "name": "17T",
+      "model": "Xiaomi M531DA",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387690949
+    },
+    "civi5PRO紫色": {
+      "name": "civi5PRO紫色",
+      "model": "Xiaomi 25067PYE3C",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796385570409
+    },
+    "civi5粉色": {
+      "name": "civi5粉色",
+      "model": "Xiaomi 25067PYE3C",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474745997
+    },
+    "17U": {
+      "name": "17U",
+      "model": "Xiaomi 2512BPNDAC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474180435
+    },
+    "18pm粉": {
+      "name": "18pm粉",
+      "model": "Xiaomi M154FF",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387614021
+    },
+    "18pm白色": {
+      "name": "18pm白色",
+      "model": "Xiaomi M154FF",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387626930
+    },
+    "17MAX": {
+      "name": "17MAX",
+      "model": "Xiaomi 2605EPN8EC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387628717
+    },
+    "18p黑": {
+      "name": "18p黑",
+      "model": "Xiaomi M610BB",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474203796
+    },
+    "18pm蓝": {
+      "name": "18pm蓝",
+      "model": "Xiaomi M154FF",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796473940204
+    },
+    "18p白": {
+      "name": "18p白",
+      "model": "Xiaomi M610BB",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387534065
+    },
+    "17白": {
+      "name": "17白",
+      "model": "Xiaomi 25113PN0EC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796473881731
+    },
+    "18p粉": {
+      "name": "18p粉",
+      "model": "Xiaomi M610BB",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387528121
+    },
+    "17蓝": {
+      "name": "17蓝",
+      "model": "Xiaomi 25113PN0EC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796473882498
+    },
+    "K100白": {
+      "name": "K100白",
+      "model": "Xiaomi M511CD",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387452435
+    },
+    "K100PRO绿": {
+      "name": "K100PRO绿",
+      "model": "Xiaomi M511CD",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387446435
+    },
+    "K100pm蓝": {
+      "name": "K100pm蓝",
+      "model": "Xiaomi M098FE",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387460839
+    },
+    "K100红": {
+      "name": "K100红",
+      "model": "Xiaomi M098FE",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387470896
+    },
+    "K100": {
+      "name": "K100",
+      "model": "Xiaomi M786BC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796387965655
+    },
+    "notePro白": {
+      "name": "notePro白",
+      "model": "Xiaomi 2607DRA18C",
+      "brightness": false,
+      "maxLevel": 1,
+      "lastSeen": 1796393726781
+    },
+    "note17Pro紫色": {
+      "name": "note17Pro紫色",
+      "model": "Xiaomi 2607DRA18C",
+      "brightness": false,
+      "maxLevel": 1,
+      "lastSeen": 1796393732244
+    },
+    "notePRO白": {
+      "name": "notePRO白",
+      "model": "Xiaomi 2607DRA18C",
+      "brightness": false,
+      "maxLevel": 1,
+      "lastSeen": 1796393741887
+    },
+    "note17白": {
+      "name": "note17白",
+      "model": "Xiaomi 26021RN18C",
+      "brightness": false,
+      "maxLevel": 1,
+      "lastSeen": 1796393859745
+    },
+    "note17紫": {
+      "name": "note17紫",
+      "model": "Xiaomi 26021RN18C",
+      "brightness": false,
+      "maxLevel": 1,
+      "lastSeen": 1796388438587
+    },
+    "turbo5MAX橙": {
+      "name": "turbo5MAX橙",
+      "model": "Xiaomi 2602BRT18C",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474248497
+    },
+    "K90MAX黑色": {
+      "name": "K90MAX黑色",
+      "model": "Xiaomi 2604FRK1EC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474247515
+    },
+    "17tPRO紫色": {
+      "name": "17tPRO紫色",
+      "model": "Xiaomi M025EC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474221733
+    },
+    "17tPRO蓝": {
+      "name": "17tPRO蓝",
+      "model": "Xiaomi M025EC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474220664
+    },
+    "17t白": {
+      "name": "17t白",
+      "model": "Xiaomi M531DA",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474222305
+    },
+    "civi紫色": {
+      "name": "civi紫色",
+      "model": "Xiaomi 25067PYE3C",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796472734946
+    },
+    "17MAX白": {
+      "name": "17MAX白",
+      "model": "Xiaomi 2605EPN8EC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474193757
+    },
+    "18PROMAX白": {
+      "name": "18PROMAX白",
+      "model": "Xiaomi M154FF",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474192439
+    },
+    "18PROMAX粉色": {
+      "name": "18PROMAX粉色",
+      "model": "Xiaomi M154FF",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474179791
+    },
+    "18pm黑": {
+      "name": "18pm黑",
+      "model": "Xiaomi M610BB",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796472990870
+    },
+    "18Pro白": {
+      "name": "18Pro白",
+      "model": "Xiaomi M610BB",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796473928120
+    },
+    "18PRO粉": {
+      "name": "18PRO粉",
+      "model": "Xiaomi M610BB",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796473927397
+    },
+    "K100黑": {
+      "name": "K100黑",
+      "model": "Xiaomi M786BC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796473980094
+    },
+    "K100pm红色": {
+      "name": "K100pm红色",
+      "model": "Xiaomi M098FE",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796473978198
+    },
+    "note17紫色": {
+      "name": "note17紫色",
+      "model": "Xiaomi 26021RN18C",
+      "brightness": false,
+      "maxLevel": 1,
+      "lastSeen": 1796479654698
+    },
+    "note17青": {
+      "name": "note17青",
+      "model": "Xiaomi 26021RN18C",
+      "brightness": false,
+      "maxLevel": 1,
+      "lastSeen": 1796474105995
+    },
+    "K100pm蓝色": {
+      "name": "K100pm蓝色",
+      "model": "Xiaomi M098FE",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474000750
+    },
+    "note17PRO蓝": {
+      "name": "note17PRO蓝",
+      "model": "Xiaomi 2607DRA18C",
+      "brightness": false,
+      "maxLevel": 1,
+      "lastSeen": 1796474102202
+    },
+    "K100绿": {
+      "name": "K100绿",
+      "model": "Xiaomi M511CD",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796473998015
+    },
+    "N17p紫色": {
+      "name": "N17p紫色",
+      "model": "Xiaomi 2607DRA18C",
+      "brightness": false,
+      "maxLevel": 1,
+      "lastSeen": 1796474103632
+    },
+    "N17p白色": {
+      "name": "N17p白色",
+      "model": "Xiaomi 2607DRA18C",
+      "brightness": false,
+      "maxLevel": 1,
+      "lastSeen": 1796474134354
+    },
+    "K100Pro白": {
+      "name": "K100Pro白",
+      "model": "Xiaomi M511CD",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796474059828
+    },
+    "A01": {
+      "name": "K80P",
+      "model": "Xiaomi 24122RKC7C",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796626347800
+    },
+    "P001F": {
+      "name": "华为nova9",
+      "model": "HUAWEI NAM-AL00",
+      "brightness": false,
+      "maxLevel": 0,
+      "lastSeen": 1796626600880
+    },
+    "PD39F": {
+      "name": "三星Galaxy S5",
+      "model": "samsung SM-G9006V",
+      "brightness": false,
+      "maxLevel": 0,
+      "lastSeen": 1796626940090
+    }
+  },
+  "presets": [
+    {
+      "name": "春节序曲抒情部分",
+      "savedAt": 1796362899239
+    },
+    {
+      "name": "春节序曲开始高潮部分",
+      "savedAt": 1796302766292
+    },
+    {
+      "name": "折风渡夜",
+      "savedAt": 1796303076100
+    },
+    {
+      "name": "追风赶月赴春山（氛围版）",
+      "savedAt": 1796381392241
+    },
+    {
+      "name": "弱水三千 (0.8xDJ版)",
+      "savedAt": 1796381710265
+    },
+    {
+      "name": "西乌旗99号公路",
+      "savedAt": 1796381911353
+    }
+  ],
+  "matrixPresets": [
+    {
+      "rows": 4,
+      "cols": 4
+    },
+    {
+      "rows": 4,
+      "cols": 6
+    },
+    {
+      "rows": 5,
+      "cols": 6
+    },
+    {
+      "rows": 3,
+      "cols": 4
+    },
+    {
+      "rows": 2,
+      "cols": 4
+    },
+    {
+      "rows": 6,
+      "cols": 8
+    }
+  ],
+  "effects": [
+    {
+      "id": "sync",
+      "name": "全体同步闪",
+      "desc": "每一拍所有手机同时亮、同时灭，就是最基础的“跟着节拍一起闪”。节奏感完全由 BPM 和闪光时长决定，40 台也只要时刻对准就是一片光。",
+      "params": [
+        {
+          "key": "everyBeats",
+          "label": "每几拍闪一次",
+          "type": "range",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "default": 1,
+          "unit": "拍",
+          "hint": "1 = 每一拍都闪；2 = 隔一拍一闪；4 = 每小节一下"
+        }
+      ]
+    },
+    {
+      "id": "sequential",
+      "name": "顺序流水",
+      "desc": "按矩阵行优先顺序（左→右、上→下）逐个点亮，节奏像跑马灯。",
+      "params": [
+        {
+          "key": "stepMs",
+          "label": "逐个间隔",
+          "type": "range",
+          "min": 10,
+          "max": 300,
+          "step": 5,
+          "default": 45,
+          "unit": "ms",
+          "hint": null
+        }
+      ]
+    },
+    {
+      "id": "snake",
+      "name": "蛇形流水",
+      "desc": "第一行从左到右、第二行从右到左，走完再折回，路径像蛇。",
+      "params": [
+        {
+          "key": "stepMs",
+          "label": "逐个间隔",
+          "type": "range",
+          "min": 10,
+          "max": 300,
+          "step": 5,
+          "default": 45,
+          "unit": "ms",
+          "hint": null
+        }
+      ]
+    },
+    {
+      "id": "center",
+      "name": "中心散开",
+      "desc": "从矩阵几何中心向四周扩散，越靠外的手机越晚点亮。",
+      "params": [
+        {
+          "key": "spreadMs",
+          "label": "扩散时长",
+          "type": "range",
+          "min": 0,
+          "max": 800,
+          "step": 10,
+          "default": 220,
+          "unit": "ms",
+          "hint": "从中心到最外圈的时间差"
+        }
+      ]
+    },
+    {
+      "id": "alternate",
+      "name": "单双交替",
+      "desc": "按行优先后序号分成单双两组，一组点亮、一组休息，按设定拍数轮换。",
+      "params": [
+        {
+          "key": "stepBeats",
+          "label": "每组持续",
+          "type": "range",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "default": 1,
+          "unit": "拍",
+          "hint": "越大越慢，1 拍即速度最快的乒乓"
+        }
+      ]
+    },
+    {
+      "id": "random",
+      "name": "统一种子随机闪",
+      "desc": "以固定种子生成随机时序，所有手机共用同一套随机数，节奏永远对齐且可复现。",
+      "params": [
+        {
+          "key": "density",
+          "label": "点亮密度",
+          "type": "range",
+          "min": 20,
+          "max": 100,
+          "step": 5,
+          "default": 70,
+          "unit": "%",
+          "hint": null
+        },
+        {
+          "key": "spreadBeat",
+          "label": "随机跨度",
+          "type": "range",
+          "min": 0.05,
+          "max": 1.0,
+          "step": 0.05,
+          "default": 0.5,
+          "unit": "拍",
+          "hint": null
+        },
+        {
+          "key": "seed",
+          "label": "随机种子",
+          "type": "range",
+          "min": 1,
+          "max": 99999,
+          "step": 1,
+          "default": 7,
+          "unit": null,
+          "hint": "改种子即换一套节奏；同种子重放一致"
+        }
+      ]
+    },
+    {
+      "id": "wave",
+      "name": "单向波浪",
+      "desc": "按行列投影做匀速传播，宽度决定同时亮起的“波带”长度；速度过快时会自动压到一拍/一小节内跑完。",
+      "params": [
+        {
+          "key": "direction",
+          "label": "方向",
+          "type": "select",
+          "options": [
+            {
+              "value": "lr",
+              "label": "左 → 右"
+            },
+            {
+              "value": "rl",
+              "label": "右 → 左"
+            },
+            {
+              "value": "tb",
+              "label": "上 → 下"
+            },
+            {
+              "value": "bt",
+              "label": "下 → 上"
+            }
+          ],
+          "default": "lr",
+          "hint": null
+        },
+        {
+          "key": "trigger",
+          "label": "触发时机",
+          "type": "select",
+          "options": [
+            {
+              "value": "bar",
+              "label": "每小节一次"
+            },
+            {
+              "value": "beat",
+              "label": "每一拍一次"
+            }
+          ],
+          "default": "bar",
+          "hint": null
+        },
+        {
+          "key": "speed",
+          "label": "传播速度",
+          "type": "range",
+          "min": 0.5,
+          "max": 20,
+          "step": 0.5,
+          "default": 4,
+          "unit": "格/秒",
+          "hint": null
+        },
+        {
+          "key": "widthCells",
+          "label": "波纹宽度",
+          "type": "range",
+          "min": 0.5,
+          "max": 8,
+          "step": 0.5,
+          "default": 1.5,
+          "unit": "格",
+          "hint": null
+        }
+      ]
+    },
+    {
+      "id": "ripple",
+      "name": "涟漪波浪",
+      "desc": "从指定坐标起，按欧氏距离一圈圈推开，适合环绕观众席的布阵。",
+      "params": [
+        {
+          "key": "originRow",
+          "label": "起点行",
+          "type": "range",
+          "min": 0,
+          "max": 11,
+          "step": 1,
+          "default": 1,
+          "unit": null,
+          "hint": null
+        },
+        {
+          "key": "originCol",
+          "label": "起点列",
+          "type": "range",
+          "min": 0,
+          "max": 11,
+          "step": 1,
+          "default": 2,
+          "unit": null,
+          "hint": null
+        },
+        {
+          "key": "trigger",
+          "label": "触发时机",
+          "type": "select",
+          "options": [
+            {
+              "value": "bar",
+              "label": "每小节一次"
+            },
+            {
+              "value": "beat",
+              "label": "每一拍一次"
+            }
+          ],
+          "default": "bar",
+          "hint": null
+        },
+        {
+          "key": "speed",
+          "label": "扩散速度",
+          "type": "range",
+          "min": 0.5,
+          "max": 20,
+          "step": 0.5,
+          "default": 3,
+          "unit": "格/秒",
+          "hint": null
+        },
+        {
+          "key": "widthCells",
+          "label": "波纹宽度",
+          "type": "range",
+          "min": 0.5,
+          "max": 8,
+          "step": 0.5,
+          "default": 2,
+          "unit": "格",
+          "hint": null
+        }
+      ]
+    },
+    {
+      "id": "collide",
+      "name": "双向对撞",
+      "desc": "两端同时起步往中间推，光带在正中撞上；每一拍反复对撞，越靠边越早亮。",
+      "params": [
+        {
+          "key": "axis",
+          "label": "对撞方向",
+          "type": "select",
+          "options": [
+            {
+              "value": "tb",
+              "label": "上下对撞"
+            },
+            {
+              "value": "lr",
+              "label": "左右对撞"
+            }
+          ],
+          "default": "tb",
+          "hint": null
+        },
+        {
+          "key": "trigger",
+          "label": "触发时机",
+          "type": "select",
+          "options": [
+            {
+              "value": "beat",
+              "label": "每一拍一次"
+            },
+            {
+              "value": "bar",
+              "label": "每小节一次"
+            }
+          ],
+          "default": "beat",
+          "hint": null
+        },
+        {
+          "key": "cellMs",
+          "label": "每格推进",
+          "type": "range",
+          "min": 5,
+          "max": 120,
+          "step": 5,
+          "default": 40,
+          "unit": "ms",
+          "hint": null
+        },
+        {
+          "key": "widthCells",
+          "label": "光带宽度",
+          "type": "range",
+          "min": 0.5,
+          "max": 6,
+          "step": 0.5,
+          "default": 1.5,
+          "unit": "格",
+          "hint": null
+        }
+      ]
+    },
+    {
+      "id": "converge",
+      "name": "中心收拢",
+      "desc": "和「中心散开」反向：外圈先亮，光一路往中心收，最后一刻聚在中间。",
+      "params": [
+        {
+          "key": "trigger",
+          "label": "触发时机",
+          "type": "select",
+          "options": [
+            {
+              "value": "beat",
+              "label": "每一拍一次"
+            },
+            {
+              "value": "bar",
+              "label": "每小节一次"
+            }
+          ],
+          "default": "beat",
+          "hint": null
+        },
+        {
+          "key": "spreadMs",
+          "label": "收拢时长",
+          "type": "range",
+          "min": 0,
+          "max": 800,
+          "step": 10,
+          "default": 260,
+          "unit": "ms",
+          "hint": "从最外圈收到中心的时间差"
+        }
+      ]
+    },
+    {
+      "id": "hbar",
+      "name": "横条滚动",
+      "desc": "一整行同时亮，逐拍往下走，到底再折回来，像一根灯管上下扫。",
+      "params": [
+        {
+          "key": "stepBeats",
+          "label": "每走一格",
+          "type": "range",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "default": 1,
+          "unit": "拍",
+          "hint": null
+        },
+        {
+          "key": "thick",
+          "label": "亮几行",
+          "type": "range",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "default": 1,
+          "unit": "行",
+          "hint": null
+        }
+      ]
+    },
+    {
+      "id": "vbar",
+      "name": "竖条滚动",
+      "desc": "一整列同时亮，逐拍左右移动，到边折返，横向扫场时最带方向感。",
+      "params": [
+        {
+          "key": "stepBeats",
+          "label": "每走一格",
+          "type": "range",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "default": 1,
+          "unit": "拍",
+          "hint": null
+        },
+        {
+          "key": "thick",
+          "label": "亮几列",
+          "type": "range",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "default": 1,
+          "unit": "列",
+          "hint": null
+        }
+      ]
+    },
+    {
+      "id": "fence",
+      "name": "栅栏滚动",
+      "desc": "等间距的光栅每拍平移一格，循环滚动不折返，适合做持续流动的底紋。",
+      "params": [
+        {
+          "key": "axis",
+          "label": "栅栏方向",
+          "type": "select",
+          "options": [
+            {
+              "value": "lr",
+              "label": "竖栅栏（左右滚）"
+            },
+            {
+              "value": "tb",
+              "label": "横栅栏（上下滚）"
+            }
+          ],
+          "default": "lr",
+          "hint": null
+        },
+        {
+          "key": "gap",
+          "label": "条纹间距",
+          "type": "range",
+          "min": 2,
+          "max": 6,
+          "step": 1,
+          "default": 3,
+          "unit": "格",
+          "hint": null
+        },
+        {
+          "key": "width",
+          "label": "条纹宽度",
+          "type": "range",
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "default": 1,
+          "unit": "格",
+          "hint": null
+        },
+        {
+          "key": "stepCells",
+          "label": "每拍移动",
+          "type": "range",
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "default": 1,
+          "unit": "格",
+          "hint": null
+        }
+      ]
+    },
+    {
+      "id": "checker",
+      "name": "棋盘跳变",
+      "desc": "黑白棋盘两组整块互换，跳变不做过渡，节奏最“硬”，适合重拍强调。",
+      "params": [
+        {
+          "key": "stepBeats",
+          "label": "每组持续",
+          "type": "range",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "default": 1,
+          "unit": "拍",
+          "hint": "1 拍即最快的黑白翻牌"
+        }
+      ]
+    },
+    {
+      "id": "zones",
+      "name": "分区交替",
+      "desc": "把矩阵沿一个方向切成几区，逐拍点亮一区，到头折返，像灯光控制器推子。",
+      "params": [
+        {
+          "key": "axis",
+          "label": "分区方向",
+          "type": "select",
+          "options": [
+            {
+              "value": "lr",
+              "label": "按列分区"
+            },
+            {
+              "value": "tb",
+              "label": "按行分区"
+            }
+          ],
+          "default": "lr",
+          "hint": null
+        },
+        {
+          "key": "zones",
+          "label": "分区数",
+          "type": "range",
+          "min": 2,
+          "max": 8,
+          "step": 1,
+          "default": 3,
+          "unit": "区",
+          "hint": null
+        },
+        {
+          "key": "stepBeats",
+          "label": "每区停留",
+          "type": "range",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "default": 1,
+          "unit": "拍",
+          "hint": null
+        }
+      ]
+    },
+    {
+      "id": "curtain",
+      "name": "开合卷帘",
+      "desc": "一拍从中心往两边拉开，下一拍从两边往中心合上，来回开合像幕布。",
+      "params": [
+        {
+          "key": "spreadMs",
+          "label": "开合时长",
+          "type": "range",
+          "min": 0,
+          "max": 800,
+          "step": 10,
+          "default": 240,
+          "unit": "ms",
+          "hint": null
+        },
+        {
+          "key": "stepBeats",
+          "label": "开/合各持续",
+          "type": "range",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "default": 1,
+          "unit": "拍",
+          "hint": null
+        }
+      ]
+    },
+    {
+      "id": "stair",
+      "name": "阶梯推移",
+      "desc": "按对角线一级一级推过去，每过一小节反向，形成斜向的往返阶梯。",
+      "params": [
+        {
+          "key": "cellMs",
+          "label": "每级间隔",
+          "type": "range",
+          "min": 5,
+          "max": 120,
+          "step": 5,
+          "default": 35,
+          "unit": "ms",
+          "hint": null
+        },
+        {
+          "key": "widthCells",
+          "label": "阶梯宽度",
+          "type": "range",
+          "min": 0.5,
+          "max": 6,
+          "step": 0.5,
+          "default": 1.2,
+          "unit": "格",
+          "hint": null
+        }
+      ]
+    },
+    {
+      "id": "comet",
+      "name": "拖尾彗星",
+      "desc": "一个亮头沿蛇形路径前进，身后几格按亮度递减留下拖尾，走到头再折回。",
+      "params": [
+        {
+          "key": "stepBeats",
+          "label": "每走一格",
+          "type": "range",
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "default": 1,
+          "unit": "拍",
+          "hint": null
+        },
+        {
+          "key": "tail",
+          "label": "拖尾长度",
+          "type": "range",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "default": 4,
+          "unit": "格",
+          "hint": null
+        },
+        {
+          "key": "decay",
+          "label": "拖尾衰减",
+          "type": "range",
+          "min": 5,
+          "max": 40,
+          "step": 1,
+          "default": 22,
+          "unit": "%",
+          "hint": "每往后一格亮度掉多少"
+        }
+      ]
+    },
+    {
+      "id": "burst",
+      "name": "彩频爆闪",
+      "desc": "每拍按密度抽一批手机同时打一下，闪长只占拍子一小段，密而短就是爆闪。手机灯是白光，颜色由灯珠本身决定。",
+      "params": [
+        {
+          "key": "density",
+          "label": "参与密度",
+          "type": "range",
+          "min": 20,
+          "max": 100,
+          "step": 5,
+          "default": 65,
+          "unit": "%",
+          "hint": null
+        },
+        {
+          "key": "ratio",
+          "label": "闪长占比",
+          "type": "range",
+          "min": 5,
+          "max": 60,
+          "step": 1,
+          "default": 22,
+          "unit": "%",
+          "hint": "占一拍的比例，越小越“闪”"
+        },
+        {
+          "key": "seed",
+          "label": "随机种子",
+          "type": "range",
+          "min": 1,
+          "max": 99999,
+          "step": 1,
+          "default": 7,
+          "unit": null,
+          "hint": "同种子重放一致"
+        }
+      ]
+    },
+    {
+      "id": "shot",
+      "name": "快闪点射",
+      "desc": "每拍只点几台，按蛇形顺序一格一格点过去，像枪口扫射，留白多、辨识度高。",
+      "params": [
+        {
+          "key": "count",
+          "label": "每拍点几台",
+          "type": "range",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "default": 2,
+          "unit": "台",
+          "hint": null
+        },
+        {
+          "key": "gapMs",
+          "label": "点与点间隔",
+          "type": "range",
+          "min": 0,
+          "max": 200,
+          "step": 5,
+          "default": 30,
+          "unit": "ms",
+          "hint": null
+        }
+      ]
+    }
+  ],
+  "mode": "beat",
+  "framePacks": [
+    {
+      "id": "p1",
+      "name": "小米18",
+      "frames": 6
+    },
+    {
+      "id": "p2",
+      "name": "测试",
+      "frames": 1
+    }
+  ],
+  "currentPack": "p1",
+  "frames": [
+    {
+      "id": "f1",
+      "name": "f1",
+      "cells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "f2",
+      "name": "f2",
+      "cells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        100,
+        100,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0,
+        0,
+        100,
+        100,
+        100,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        100,
+        100,
+        100,
+        0
+      ]
+    },
+    {
+      "id": "f3",
+      "name": "f3",
+      "cells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        100,
+        100,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        100,
+        100,
+        100,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        100,
+        100,
+        100,
+        0
+      ]
+    },
+    {
+      "id": "f4",
+      "name": "f4",
+      "cells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        0,
+        100,
+        0,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        0,
+        100,
+        0,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100
+      ]
+    },
+    {
+      "id": "f5",
+      "name": "f5",
+      "cells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        100,
+        0,
+        100,
+        0,
+        100,
+        0,
+        100,
+        0,
+        100,
+        0,
+        100,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "f6",
+      "name": "f6",
+      "cells": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    }
+  ],
+  "frameCanvas": {
+    "rows": 6,
+    "cols": 5
+  },
+  "sequences": [
+    {
+      "id": "s2",
+      "name": "s1",
+      "pack": "p1",
+      "steps": 36,
+      "totalMs": 26400
+    }
+  ]
+}

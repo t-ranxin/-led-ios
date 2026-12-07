@@ -1,0 +1,178 @@
+{
+  "春节序曲抒情部分": {
+    "savedAt": 1796362899239,
+    "config": {
+      "tempo": {
+        "bpm": 78.0,
+        "beatsPerBar": 2,
+        "offsetMs": 0
+      },
+      "flash": {
+        "durationMs": 260,
+        "level": 100,
+        "downbeat": {
+          "enabled": true,
+          "level": 100,
+          "durationMs": 380
+        },
+        "preview": false
+      },
+      "effect": {
+        "type": "sequential",
+        "params": {
+          "stepMs": 45.0
+        }
+      },
+      "seed": 7
+    }
+  },
+  "春节序曲开始高潮部分": {
+    "savedAt": 1796302766292,
+    "config": {
+      "matrix": {
+        "rows": 5,
+        "cols": 5,
+        "layout": {
+          "0-0": "P9FB0"
+        }
+      },
+      "tempo": {
+        "bpm": 146.2,
+        "beatsPerBar": 4,
+        "offsetMs": 0
+      },
+      "flash": {
+        "durationMs": 165,
+        "level": 100,
+        "downbeat": {
+          "enabled": true,
+          "level": 100,
+          "durationMs": 215
+        },
+        "preview": false
+      },
+      "effect": {
+        "type": "sync",
+        "params": {
+          "everyBeats": 1.0
+        }
+      },
+      "seed": 7
+    }
+  },
+  "折风渡夜": {
+    "savedAt": 1796303076100,
+    "config": {
+      "matrix": {
+        "rows": 5,
+        "cols": 5,
+        "layout": {
+          "0-0": "P9FB0"
+        }
+      },
+      "tempo": {
+        "bpm": 130.2,
+        "beatsPerBar": 4,
+        "offsetMs": 0
+      },
+      "flash": {
+        "durationMs": 165,
+        "level": 100,
+        "downbeat": {
+          "enabled": true,
+          "level": 100,
+          "durationMs": 215
+        },
+        "preview": false
+      },
+      "effect": {
+        "type": "sync",
+        "params": {
+          "everyBeats": 1.0
+        }
+      },
+      "seed": 7
+    }
+  },
+  "追风赶月赴春山（氛围版）": {
+    "savedAt": 1796381392241,
+    "config": {
+      "tempo": {
+        "bpm": 93.8,
+        "beatsPerBar": 4,
+        "offsetMs": -20
+      },
+      "flash": {
+        "durationMs": 165,
+        "level": 100,
+        "downbeat": {
+          "enabled": true,
+          "level": 100,
+          "durationMs": 215
+        },
+        "preview": false
+      },
+      "effect": {
+        "type": "sync",
+        "params": {
+          "everyBeats": 1.0
+        }
+      },
+      "seed": 7
+    }
+  },
+  "弱水三千 (0.8xDJ版)": {
+    "savedAt": 1796381710265,
+    "config": {
+      "tempo": {
+        "bpm": 103.8,
+        "beatsPerBar": 4,
+        "offsetMs": -20
+      },
+      "flash": {
+        "durationMs": 165,
+        "level": 100,
+        "downbeat": {
+          "enabled": true,
+          "level": 100,
+          "durationMs": 215
+        },
+        "preview": false
+      },
+      "effect": {
+        "type": "sync",
+        "params": {
+          "everyBeats": 1.0
+        }
+      },
+      "seed": 7
+    }
+  },
+  "西乌旗99号公路": {
+    "savedAt": 1796381911353,
+    "config": {
+      "tempo": {
+        "bpm": 85.2,
+        "beatsPerBar": 4,
+        "offsetMs": -20
+      },
+      "flash": {
+        "durationMs": 165,
+        "level": 100,
+        "downbeat": {
+          "enabled": true,
+          "level": 100,
+          "durationMs": 215
+        },
+        "preview": false
+      },
+      "effect": {
+        "type": "sync",
+        "params": {
+          "everyBeats": 1.0
+        }
+      },
+      "seed": 7
+    }
+  }
+}

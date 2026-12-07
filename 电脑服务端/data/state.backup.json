@@ -1,0 +1,373 @@
+{
+  "matrix": {
+    "rows": 4,
+    "cols": 4,
+    "layout": {
+      "0-0": "P9FB0"
+    }
+  },
+  "tempo": {
+    "bpm": 120.0,
+    "beatsPerBar": 4,
+    "offsetMs": 0,
+    "beatPeriodMs": 500.0
+  },
+  "flash": {
+    "durationMs": 80,
+    "level": 70,
+    "downbeat": {
+      "enabled": false,
+      "level": 100,
+      "durationMs": 150
+    },
+    "preview": false
+  },
+  "effect": {
+    "type": "sync",
+    "params": {
+      "everyBeats": 1.0
+    }
+  },
+  "seed": 1234,
+  "devices": {
+    "P9FB0": {
+      "name": "P9FB0",
+      "model": "Xiaomi 25098PN5AC",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796310078130
+    },
+    "P0000": {
+      "name": "P0000",
+      "model": "Xiaomi 25019PNF3C",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796308411794
+    },
+    "P09E1": {
+      "name": "P09E1",
+      "model": "Xiaomi 25079RPDCC",
+      "brightness": true,
+      "maxLevel": 15,
+      "lastSeen": 1796309503745
+    },
+    "小米15u": {
+      "name": "P0000",
+      "model": "Xiaomi 25019PNF3C",
+      "brightness": true,
+      "maxLevel": 100,
+      "lastSeen": 1796309454568
+    }
+  },
+  "presets": [
+    {
+      "name": "春节序曲抒情部分",
+      "savedAt": 1796302627066
+    },
+    {
+      "name": "春节序曲开始高潮部分",
+      "savedAt": 1796302766292
+    },
+    {
+      "name": "折风渡夜",
+      "savedAt": 1796303076100
+    }
+  ],
+  "matrixPresets": [
+    {
+      "rows": 4,
+      "cols": 4
+    },
+    {
+      "rows": 4,
+      "cols": 6
+    },
+    {
+      "rows": 5,
+      "cols": 6
+    },
+    {
+      "rows": 3,
+      "cols": 4
+    },
+    {
+      "rows": 2,
+      "cols": 4
+    },
+    {
+      "rows": 6,
+      "cols": 8
+    }
+  ],
+  "effects": [
+    {
+      "id": "sync",
+      "name": "全体同步闪",
+      "desc": "每一拍所有手机同时亮、同时灭，就是最基础的“跟着节拍一起闪”。节奏感完全由 BPM 和闪光时长决定，40 台也只要时刻对准就是一片光。",
+      "params": [
+        {
+          "key": "everyBeats",
+          "label": "每几拍闪一次",
+          "type": "range",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "default": 1,
+          "unit": "拍",
+          "hint": "1 = 每一拍都闪；2 = 隔一拍一闪；4 = 每小节一下"
+        }
+      ]
+    },
+    {
+      "id": "sequential",
+      "name": "顺序流水",
+      "desc": "按矩阵行优先顺序（左→右、上→下）逐个点亮，节奏像跑马灯。",
+      "params": [
+        {
+          "key": "stepMs",
+          "label": "逐个间隔",
+          "type": "range",
+          "min": 10,
+          "max": 300,
+          "step": 5,
+          "default": 45,
+          "unit": "ms",
+          "hint": null
+        }
+      ]
+    },
+    {
+      "id": "snake",
+      "name": "蛇形流水",
+      "desc": "第一行从左到右、第二行从右到左，走完再折回，路径像蛇。",
+      "params": [
+        {
+          "key": "stepMs",
+          "label": "逐个间隔",
+          "type": "range",
+          "min": 10,
+          "max": 300,
+          "step": 5,
+          "default": 45,
+          "unit": "ms",
+          "hint": null
+        }
+      ]
+    },
+    {
+      "id": "center",
+      "name": "中心散开",
+      "desc": "从矩阵几何中心向四周扩散，越靠外的手机越晚点亮。",
+      "params": [
+        {
+          "key": "spreadMs",
+          "label": "扩散时长",
+          "type": "range",
+          "min": 0,
+          "max": 800,
+          "step": 10,
+          "default": 220,
+          "unit": "ms",
+          "hint": "从中心到最外圈的时间差"
+        }
+      ]
+    },
+    {
+      "id": "alternate",
+      "name": "单双交替",
+      "desc": "按行优先后序号分成单双两组，一组点亮、一组休息，按设定拍数轮换。",
+      "params": [
+        {
+          "key": "stepBeats",
+          "label": "每组持续",
+          "type": "range",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "default": 1,
+          "unit": "拍",
+          "hint": "越大越慢，1 拍即速度最快的乒乓"
+        }
+      ]
+    },
+    {
+      "id": "random",
+      "name": "统一种子随机闪",
+      "desc": "以固定种子生成随机时序，所有手机共用同一套随机数，节奏永远对齐且可复现。",
+      "params": [
+        {
+          "key": "density",
+          "label": "点亮密度",
+          "type": "range",
+          "min": 20,
+          "max": 100,
+          "step": 5,
+          "default": 70,
+          "unit": "%",
+          "hint": null
+        },
+        {
+          "key": "spreadBeat",
+          "label": "随机跨度",
+          "type": "range",
+          "min": 0.05,
+          "max": 1.0,
+          "step": 0.05,
+          "default": 0.5,
+          "unit": "拍",
+          "hint": null
+        },
+        {
+          "key": "seed",
+          "label": "随机种子",
+          "type": "range",
+          "min": 1,
+          "max": 99999,
+          "step": 1,
+          "default": 7,
+          "unit": null,
+          "hint": "改种子即换一套节奏；同种子重放一致"
+        }
+      ]
+    },
+    {
+      "id": "wave",
+      "name": "单向波浪",
+      "desc": "按行列投影做匀速传播，宽度决定同时亮起的“波带”长度；速度过快时会自动压到一拍/一小节内跑完。",
+      "params": [
+        {
+          "key": "direction",
+          "label": "方向",
+          "type": "select",
+          "options": [
+            {
+              "value": "lr",
+              "label": "左 → 右"
+            },
+            {
+              "value": "rl",
+              "label": "右 → 左"
+            },
+            {
+              "value": "tb",
+              "label": "上 → 下"
+            },
+            {
+              "value": "bt",
+              "label": "下 → 上"
+            }
+          ],
+          "default": "lr",
+          "hint": null
+        },
+        {
+          "key": "trigger",
+          "label": "触发时机",
+          "type": "select",
+          "options": [
+            {
+              "value": "bar",
+              "label": "每小节一次"
+            },
+            {
+              "value": "beat",
+              "label": "每一拍一次"
+            }
+          ],
+          "default": "bar",
+          "hint": null
+        },
+        {
+          "key": "speed",
+          "label": "传播速度",
+          "type": "range",
+          "min": 0.5,
+          "max": 20,
+          "step": 0.5,
+          "default": 4,
+          "unit": "格/秒",
+          "hint": null
+        },
+        {
+          "key": "widthCells",
+          "label": "波纹宽度",
+          "type": "range",
+          "min": 0.5,
+          "max": 8,
+          "step": 0.5,
+          "default": 1.5,
+          "unit": "格",
+          "hint": null
+        }
+      ]
+    },
+    {
+      "id": "ripple",
+      "name": "涟漪波浪",
+      "desc": "从指定坐标起，按欧氏距离一圈圈推开，适合环绕观众席的布阵。",
+      "params": [
+        {
+          "key": "originRow",
+          "label": "起点行",
+          "type": "range",
+          "min": 0,
+          "max": 11,
+          "step": 1,
+          "default": 1,
+          "unit": null,
+          "hint": null
+        },
+        {
+          "key": "originCol",
+          "label": "起点列",
+          "type": "range",
+          "min": 0,
+          "max": 11,
+          "step": 1,
+          "default": 2,
+          "unit": null,
+          "hint": null
+        },
+        {
+          "key": "trigger",
+          "label": "触发时机",
+          "type": "select",
+          "options": [
+            {
+              "value": "bar",
+              "label": "每小节一次"
+            },
+            {
+              "value": "beat",
+              "label": "每一拍一次"
+            }
+          ],
+          "default": "bar",
+          "hint": null
+        },
+        {
+          "key": "speed",
+          "label": "扩散速度",
+          "type": "range",
+          "min": 0.5,
+          "max": 20,
+          "step": 0.5,
+          "default": 3,
+          "unit": "格/秒",
+          "hint": null
+        },
+        {
+          "key": "widthCells",
+          "label": "波纹宽度",
+          "type": "range",
+          "min": 0.5,
+          "max": 8,
+          "step": 0.5,
+          "default": 2,
+          "unit": "格",
+          "hint": null
+        }
+      ]
+    }
+  ]
+}
