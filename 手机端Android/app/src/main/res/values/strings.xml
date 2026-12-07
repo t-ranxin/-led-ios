@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">闪灯从机</string>
+    <string name="channel_name">闪灯同步运行中</string>
+    <string name="channel_desc">保持与主控的 WebSocket 连接并按时执行闪光</string>
+    <string name="notif_title">%1$s · 闪灯从机</string>
+    <string name="notif_channel">闪灯同步</string>
+    <string name="notif_channel_desc">常驻通知，关闭后系统可能冻结定时器</string>
+</resources>
