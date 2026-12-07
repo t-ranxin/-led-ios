@@ -1,0 +1,113 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.ledsync.slave"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+8-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:4:5-67
+11-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:5:5-79
+12-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+13-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:6:5-76
+13-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:6:22-73
+14    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+14-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:7:5-76
+14-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:7:22-73
+15    <uses-permission android:name="android.permission.WAKE_LOCK" />
+15-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:8:5-68
+15-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:8:22-65
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+16-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:9:5-77
+16-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:9:22-74
+17    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+17-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:10:5-77
+17-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:10:22-74
+18    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+18-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:11:5-95
+18-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:11:22-92
+19    <uses-permission android:name="android.permission.CAMERA" />
+19-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:12:5-65
+19-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:12:22-62
+20
+21    <uses-feature
+21-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:14:5-91
+22        android:name="android.hardware.camera.flash"
+22-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:14:19-63
+23        android:required="false" />
+23-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:14:64-88
+24    <uses-feature
+24-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:15:5-85
+25        android:name="android.hardware.camera"
+25-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:15:19-57
+26        android:required="false" />
+26-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:15:58-82
+27
+28    <application
+28-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:17:5-46:19
+29        android:allowBackup="true"
+29-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:18:9-35
+30        android:debuggable="true"
+31        android:extractNativeLibs="false"
+32        android:icon="@drawable/ic_launcher"
+32-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:19:9-45
+33        android:label="@string/app_name"
+33-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:20:9-41
+34        android:supportsRtl="true"
+34-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:21:9-35
+35        android:theme="@style/AppTheme"
+35-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:23:9-40
+36        android:usesCleartextTraffic="true" >
+36-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:22:9-44
+37        <activity
+37-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:25:9-35:20
+38            android:name="com.ledsync.slave.MainActivity"
+38-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:26:13-41
+39            android:exported="true"
+39-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:27:13-36
+40            android:launchMode="singleTop"
+40-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:28:13-43
+41            android:screenOrientation="portrait"
+41-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:29:13-49
+42            android:windowSoftInputMode="adjustResize" >
+42-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:30:13-55
+43            <intent-filter>
+43-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:31:13-34:29
+44                <action android:name="android.intent.action.MAIN" />
+44-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:32:17-69
+44-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:32:25-66
+45
+46                <category android:name="android.intent.category.LAUNCHER" />
+46-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:33:17-77
+46-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:33:27-74
+47            </intent-filter>
+48        </activity>
+49
+50        <service
+50-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:37:9-39:40
+51            android:name="com.ledsync.slave.SlaveService"
+51-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:38:13-41
+52            android:exported="false" />
+52-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:39:13-37
+53
+54        <activity
+54-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:41:9-45:47
+55            android:name="com.ledsync.slave.QrScanActivity"
+55-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:42:13-43
+56            android:exported="false"
+56-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:43:13-37
+57            android:screenOrientation="portrait"
+57-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:44:13-49
+58            android:theme="@style/AppTheme" />
+58-->C:\Users\TX\Desktop\-led--main\手机LED同步控制\手机端app\app\src\main\AndroidManifest.xml:45:13-44
+59    </application>
+60
+61</manifest>

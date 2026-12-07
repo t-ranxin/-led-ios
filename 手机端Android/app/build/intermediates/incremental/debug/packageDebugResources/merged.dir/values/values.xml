@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#38F5B0</color>
+    <color name="bg">#08090D</color>
+    <color name="card">#141821</color>
+    <color name="danger">#FF4D5E</color>
+    <color name="line">#262C38</color>
+    <color name="muted">#8B93A6</color>
+    <color name="text">#F2F5FF</color>
+    <color name="warn">#FFB347</color>
+    <string name="app_name">闪灯从机</string>
+    <string name="channel_desc">保持与主控的 WebSocket 连接并按时执行闪光</string>
+    <string name="channel_name">闪灯同步运行中</string>
+    <string name="notif_channel">闪灯同步</string>
+    <string name="notif_channel_desc">常驻通知，关闭后系统可能冻结定时器</string>
+    <string name="notif_title">%1$s · 闪灯从机</string>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/muted</item>
+    </style>
+</resources>

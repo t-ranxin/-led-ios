@@ -1,0 +1,18 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color bg
+color card
+color danger
+color line
+color muted
+color text
+color warn
+drawable ic_launcher
+string app_name
+string channel_desc
+string channel_name
+string notif_channel
+string notif_channel_desc
+string notif_title
+style AppTheme

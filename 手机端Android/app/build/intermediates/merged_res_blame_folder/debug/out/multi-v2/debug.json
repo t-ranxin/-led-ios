@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.ledsync.slave.app-merged_res-5:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "C:\\Users\\TX\\Desktop\\-led--main\\手机LED同步控制\\手机端app\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "2,4,3,6,7,5",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "55,146,97,266,313,214",
+                        "endColumns": "41,67,48,46,64,51",
+                        "endOffsets": "92,209,141,308,373,261"
+                    },
+                    "to": {
+                        "startLines": "10,11,12,13,14,15",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "370,412,480,529,576,641",
+                        "endColumns": "41,67,48,46,64,51",
+                        "endOffsets": "407,475,524,571,636,688"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\TX\\Desktop\\-led--main\\手机LED同步控制\\手机端app\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "7,2,3,8,4,6,5,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "249,55,92,290,131,209,170,331",
+                        "endColumns": "40,36,38,40,38,39,38,38",
+                        "endOffsets": "285,87,126,326,165,244,204,365"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,96,133,172,213,252,292,331",
+                        "endColumns": "40,36,38,40,38,39,38,38",
+                        "endOffsets": "91,128,167,208,247,287,326,365"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\TX\\Desktop\\-led--main\\手机LED同步控制\\手机端app\\app\\src\\main\\res\\values\\themes.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "9",
+                        "endColumns": "12",
+                        "endOffsets": "526"
+                    },
+                    "to": {
+                        "startLines": "16",
+                        "startColumns": "4",
+                        "startOffsets": "693",
+                        "endLines": "23",
+                        "endColumns": "12",
+                        "endOffsets": "1164"
+                    }
+                }
+            ]
+        }
+    ]
+}
